@@ -16,9 +16,3 @@ This repository contains a suite of notebooks experimenting with LLM application
 | `chatbot_trials.ipynb` | Builds a chatbot interface over LLMs to support dialogue and context handling |
 | `text_to_image_.ipynb` | Exploration of text-to-image generative models and prompt engineering |
 
-## Requirements & Setup
-
-Install the required packages:
-
-```bash
-pip install -r requirements.txt
